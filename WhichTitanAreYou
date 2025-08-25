@@ -1,0 +1,28 @@
+Play_Game = input("Do you want to play a game? Type yes or no: ")
+if Play_Game == "no":
+  print("Get out of here! >:( ")
+else:
+  print("Let see which Teen Titan you are! ")
+  Ans_1 = input("Do you want to have powers or no powers? ")
+  if Ans_1 == "no powers":
+    print("You are Robin!")
+    print("Hope you enjoyed the game!")
+  else:
+    Ans_2 = input(
+        "Do you want to be half human and half robot? Type yes or no: ")
+    if Ans_2 == "yes":
+      print("You are Cyborg! ")
+      print("Hope you enjoyed the game!")
+    else:
+      Ans_3 = input("Do you want to turn into an animal? Type yes or no?: ")
+      if Ans_3 == "yes":
+        print("You are Beast Boy! ")
+        print("Hope you enjoyed the game!")
+      else:
+        Ans_4 = input("Do you want to shoot laser beams? Type yes or no: ")
+        if Ans_4 == "yes":
+          print("You are Starfire!")
+          print("Hope you enjoyed the game!")
+        else:
+          print("I guess you are Raven!")
+          print("Hope you enjoyed the game!")
